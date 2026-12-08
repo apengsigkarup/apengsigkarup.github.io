@@ -273,31 +273,7 @@ Published collaborative research works are listed here.
   <td valign="top">
     <b>A polynomial-corrected shifted boundary method for fully nonlinear wave-structure interaction simulations on non-conformal spectral elements</b>
     <p>
-      We present a high-order unfitted numerical framework for simulating
-      fully nonlinear wave-structure interactions based on potential flow
-      theory. The approach combines a polynomial-corrected shifted boundary
-      method with unfitted spectral element discretizations, allowing
-      evolving free surfaces, variable bathymetry, and stationary or
-      prescribed-motion structures to be represented on a Cartesian
-      background mesh without remeshing. Three methodological extensions
-      are introduced: local non-conforming mesh refinement using
-      Nitsche-mortaring to resolve multiple geometric length scales;
-      a volume-fraction-based criterion for selecting active elements
-      suitable for high-order basis functions; and a Lagrangian
-      acceleration potential formulation for suppressing artificial
-      oscillations in hydrodynamic force predictions caused by changes
-      in the active computational elements.
-      The framework is assessed through numerical convergence studies
-      and a comprehensive range of wave-structure interaction benchmarks,
-      including hydrodynamic loading on submerged cylinders, solitary
-      wave interactions with fixed structures, large-amplitude forced
-      cylinder motions, piston-generated regular and irregular waves,
-      irregular wave shoaling over a beach, and nonlinear hydrodynamic
-      forces on a surface-piercing barge undergoing prescribed heave
-      motion. The numerical results demonstrate good agreement with
-      analytical, semi-analytical, computational, and experimental
-      reference solutions, highlighting the flexibility and accuracy
-      of the proposed high-order unfitted numerical framework.
+      We present a high-order unfitted computational framework for fully nonlinear potential flow to simulate wave-structure interactions. The model employs a polynomial-corrected shifted boundary approximation on unfitted spectral elements. Here, the free surface, bathymetry, and fixed or forced, fully or partially submerged structures are embedded onto a simple Cartesian background mesh. This is done without remeshing as the free surface deforms and the structures move. In addition to the inclusion of structures, we present three methodological extensions: i) non-conformal local mesh refinement via a Nitsche-mortaring method, enabling efficient resolution of geometric features across different length scales; ii) element selection for the unfitted domain based on a volume fraction criterion, for which we investigate the favorable choice for high-order basis functions; and iii) smooth force computations through a Lagrangian acceleration potential, reducing spurious force oscillations as elements are switched on and off due to moving structures. The model is verified and validated through a series of numerical experiments, including convergence studies on non-conformal meshes, force computations on a forced cylinder in an infinite domain, solitary wave interaction with a fixed, fully submerged cylinder, nonlinear forces on a submerged cylinder undergoing large-amplitude motions, regular and irregular wave generation by a moving piston, including the shoaling of irregular waves on a beach, and nonlinear forces on a surface-piercing barge in forced heave. Overall, good agreement is obtained with analytical, semi-analytical, numerical, and experimental reference results.
     </p>
     <a href="https://arxiv.org/search/?searchtype=author&amp;query=Visbech%2C+Jens"
        target="_blank">Jens Visbech</a>,
